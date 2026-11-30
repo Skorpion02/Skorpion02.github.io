@@ -3,6 +3,8 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=1000&color=E8BF96&center=true&vCenter=true&width=800&lines=Roberto+De+Gouveia;Full+Stack+Developer+%7C+Data+Scientist;Apasionado+por+la+tecnolog%C3%ADa+y+los+datos;Innovando+en+cada+proyecto" alt="Typing SVG" />
 </p>
 
+> Source code of my personal portfolio website, live at https://skorpion02.github.io/ (HTML, Bootstrap, jQuery, GSAP).
+
 <p align="center">
   <a href="https://skorpion02.github.io/"><img src="https://img.shields.io/badge/🌐%20Visita%20mi%20Portfolio-E8BF96?style=for-the-badge&logo=firefox-browser&logoColor=white" alt="Portfolio" /></a>
   <a href="https://github.com/Skorpion02"><img src="https://komarev.com/ghpvc/?username=Skorpion02&label=Visitas&style=for-the-badge&color=52526c" alt="Profile Views" /></a>
@@ -56,15 +58,15 @@
 - 📊 **Data Science** – Insights accionables y visualización
 - 🤖 **Machine Learning** – Modelos predictivos y automatización
 - 🔧 **ETL & Preprocesamiento** – Limpieza y preparación de datos
-- 📂 **DevOps & Git** – Integración y control profesional
+- 📂 **Git** – Control de versiones
 
 ---
 
 ## 🏆 Proyectos Destacados
 
 ### 📈 Data Science
-- **[Bank Marketing Campaign Analysis](https://github.com/Skorpion02/Bank_campaing)** – Análisis predictivo de campañas bancarias
-- **[Titanic Insights](https://github.com/Skorpion02/Titanic_Insights)** – Análisis de supervivencia del Titanic
+- **[Bank Marketing Campaign Analysis](https://github.com/Skorpion02/Bank_campaign)** – Análisis predictivo de campañas bancarias
+- **[Unveiling Titanic Survival](https://github.com/Skorpion02/Unveiling-Titanic-Survival)** – Análisis de supervivencia del Titanic
 - **[Car Evaluation](https://github.com/Skorpion02/Car_evaluation)** – Sistema de evaluación de automóviles
 - **[UFO Insights](https://github.com/Skorpion02/UFO_Unveiling_Temporal_Patterns)** – Análisis temporal de avistamientos OVNI
 
@@ -75,8 +77,8 @@
 - **[IMEI Lookup](https://github.com/Skorpion02/IMEIs-Lookup)** – Herramienta de consulta IMEI
 
 ### 🎮 Proyectos de Aprendizaje
-- **[Slot Machine](https://github.com/Skorpion02/Machine_Slot)** – Máquina tragamonedas en Java
-- **[Racing Game](https://github.com/Skorpion02/Racing_Game)** – Juego de carreras
+- **[Slot Machine](https://github.com/Skorpion02/Machine_Slot)** – Máquina tragamonedas en JavaScript ([demo](https://skorpion02.github.io/Machine_Slot/))
+- **[Racing Game](https://github.com/Skorpion02/Racing_Game)** – Juego de carreras ([demo](https://skorpion02.github.io/Racing_Game/))
 
 ---
 
@@ -84,7 +86,6 @@
 
 <p align="center">
   <a href="mailto:degouveia1115@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white"/></a>
-  <a href="tel:+34603038257"><img src="https://img.shields.io/badge/Teléfono-34%20603%2003%2082%2057-blue?style=flat&logo=phone&logoColor=white"/></a>
   <img src="https://img.shields.io/badge/Madrid,%20España-ffb300?style=flat&logo=google-maps&logoColor=white"/>
 </p>
 
@@ -166,10 +167,6 @@ Este portfolio está construido con:
 - **Swiper** – Sliders y carruseles
 
 ---
-
-<p align="center"; h1>
- ✨🚨 ¡HAZ CLIC AQUÍ! 🚨✨
-</p>
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=900&color=F7B801&center=true&vCenter=true&width=500&lines=¡VISITA+MI+PORTFOLIO!;Proyectos+de+alto+impacto+te+esperan;Full+Stack+%7C+Data+Science;Haz+clic+abajo+%F0%9F%91%87" alt="Typing SVG" />
