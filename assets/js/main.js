@@ -2474,27 +2474,4 @@
   }
 })(jQuery);
 
-const contactForm = document.getElementById("contact-form"),
-  contactMessage = document.getElementById("contact-message");
-
-const sendEmail = (e) => {
-  e.preventDefault();
-
-  emailjs
-    .sendForm(
-      "service_55806qq",
-      "template_671g3hp",
-      "#contact-form",
-      "_8LOWD5nSc_a5Vyc-"
-    )
-    .then(
-      () => {
-        contactMessage.textContent = "Message sent sucessfully!";
-      },
-      () => {
-        contactMessage.textContent = "Message not sent (service error)";
-      }
-    );
-};
-
-contactForm.addEventListener("submit", sendEmail);
+// Contact form submission is handled by the inline EmailJS script in index.html.

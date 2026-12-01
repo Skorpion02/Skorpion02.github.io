@@ -3125,31 +3125,6 @@
   margin-bottom: -1px;
 }
 @font-face {
-  font-family: euclid_Circular_B;
-  src: url("../fonts/euclid-circular-b/euclid-circular-b-light.ttf");
-  font-weight: 300;
-}
-@font-face {
-  font-family: euclid_Circular_B;
-  src: url("../fonts/euclid-circular-b/euclid-circular-b-regular.ttf");
-  font-weight: 400;
-}
-@font-face {
-  font-family: euclid_Circular_B;
-  src: url("../fonts/euclid-circular-b/euclid-circular-b-medium.ttf");
-  font-weight: 500;
-}
-@font-face {
-  font-family: euclid_Circular_B;
-  src: url("../fonts/euclid-circular-b/euclid-circular-b-semibold.ttf");
-  font-weight: 600;
-}
-@font-face {
-  font-family: euclid_Circular_B;
-  src: url("../fonts/euclid-circular-b/euclid-circular-b-bold.ttf");
-  font-weight: 700;
-}
-@font-face {
   font-family: Estedad;
   src: url("../fonts/estedad/estedad-semibold.ttf");
   font-weight: 600;
@@ -3164,143 +3139,8 @@
   src: url("../fonts/estedad/estedad-regular.ttf");
   font-weight: 400;
 }
-@font-face {
-  font-family: newYork;
-  src: url("../fonts/newyork/FontsFree-Net-NewYork.ttf");
-  font-weight: 400;
-}
-@font-face {
-  font-family: gallient;
-  src: url("../fonts/gallient/gallientregular-ezomp.ttf");
-  font-weight: 400;
-}
-@font-face {
-  font-family: RomanStory;
-  src: url("../fonts/roman/Romans-Story.ttf");
-  font-weight: 400;
-}
-@font-face {
-  font-family: ClashDisplay;
-  src: url("../fonts/clashdisplay/clashdisplay-light.ttf");
-  font-weight: 300;
-}
-@font-face {
-  font-family: ClashDisplay;
-  src: url("../fonts/clashdisplay/clashdisplay-regular.ttf");
-  font-weight: 400;
-}
-@font-face {
-  font-family: ClashDisplay;
-  src: url("../fonts/clashdisplay/clashdisplay-medium.ttf");
-  font-weight: 500;
-}
-@font-face {
-  font-family: ClashDisplay;
-  src: url("../fonts/clashdisplay/clashdisplay-semibold.ttf");
-  font-weight: 600;
-}
-@font-face {
-  font-family: ClashDisplay;
-  src: url("../fonts/clashdisplay/clashdisplay-bold.ttf");
-  font-weight: 700;
-}
-@font-face {
-  font-family: Glorify DEMO;
-  src: url("../fonts/glorify/glorifydemo-bw3j3.otf");
-  font-weight: 400;
-}
-@font-face {
-  font-family: Canela;
-  src: url("../fonts/canela/canela-regular-trial.otf");
-  font-weight: 400;
-}
-@font-face {
-  font-family: Canela;
-  src: url("../fonts/canela/canela-medium-trial.otf");
-  font-weight: 500;
-}
-@font-face {
-  font-family: Graphik;
-  src: url("../fonts/graphik/graphikbold.otf");
-  font-weight: 700;
-}
-@font-face {
-  font-family: Graphik;
-  src: url("../fonts/graphik/graphikmedium.otf");
-  font-weight: 500;
-}
-@font-face {
-  font-family: Graphik;
-  src: url("../fonts/graphik/graphikregular.otf");
-  font-weight: 400;
-}
-@font-face {
-  font-family: Graphik;
-  src: url("../fonts/graphik/graphiksemibold.otf");
-  font-weight: 600;
-}
-@font-face {
-  font-family: tropline;
-  src: url("../fonts/tropline/Tropiline-Regular.ttf");
-  font-weight: 400;
-}
-@font-face {
-  font-family: tropline;
-  src: url("../fonts/tropline/Tropiline-SemiBold.ttf");
-  font-weight: 600;
-}
-@font-face {
-  font-family: tropline;
-  src: url("../fonts/tropline/Tropiline-Bold.ttf");
-  font-weight: 700;
-}
-@font-face {
-  font-family: larken;
-  src: url("../fonts/larken/larkendemo-regular.otf");
-  font-weight: 400;
-}
-@font-face {
-  font-family: moret;
-  src: url("../fonts/moret/moret-book.otf");
-  font-weight: 350;
-}
-@font-face {
-  font-family: moret;
-  src: url("../fonts/moret/moret-regular.otf");
-  font-weight: 400;
-}
-@font-face {
-  font-family: moret;
-  src: url("../fonts/moret/moret-semibold.otf");
-  font-weight: 600;
-}
-@font-face {
-  font-family: moret;
-  src: url("../fonts/moret/moret-bold.otf");
-  font-weight: 700;
-}
-@font-face {
-  font-family: moret;
-  src: url("./assets/fonts/moret/Moret-Extrabold.otf");
-  font-weight: 800;
-}
-@font-face {
-  font-family: Monument;
-  src: url("./assets/fonts/Monument/MonumentExtended-Regular.otf");
-  font-weight: 400;
-}
-@font-face {
-  font-family: Monument;
-  src: url("./assets/fonts/Monument/MonumentExtended-Ultrabold.otf");
-  font-weight: 800;
-}
-@font-face {
-  font-family: SangBleu;
-  src: url("./assets/fonts/sangBleu/SangBleu-Sunrise.ttf");
-  font-weight: 400;
-}
 :root {
-  --font_primary: "euclid_Circular_B";
+  --font_primary: "Estedad", sans-serif;
   --font_estedad: "Estedad";
   --font_newyork: "newYork";
   --font_gallient: "gallient";
@@ -3577,7 +3417,7 @@
   padding: 0;
 }
 body {
-  font-family: "euclid_Circular_B";
+  font-family: "Estedad", sans-serif;
 }
 html {
   scroll-behavior: smooth;
